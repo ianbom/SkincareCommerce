@@ -37,5 +37,5 @@ createInertiaApp({
     },
 });
 
-// This will set light / dark mode on load...
+// This keeps the app in light mode on load.
 initializeTheme();
